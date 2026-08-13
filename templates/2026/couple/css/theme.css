@@ -1,0 +1,35 @@
+:root{
+	--theme-color: #ba1368;
+	--header-title-size: 20px;
+}
+
+.fix_area .page_deco{
+	pointer-events: none;
+	/* width:1788px; */
+	width:1484px;
+	position: absolute;
+	bottom:calc(100% - 1px);
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+.data .button.blue{
+	bottom: 13.5%;
+}
+.data .button.line{
+	bottom: 1.5%;
+}
+
+.player .button.blue{
+	bottom: 9%;
+}
+.player .button.line{
+	bottom:1%;
+}
+
+.footer .button.blue{
+	bottom:13.5%;
+}
+.footer .button.line{
+	bottom:3.8%;
+}

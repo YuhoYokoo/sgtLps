@@ -1,0 +1,45 @@
+:root{
+	--theme-color: #1a2c7a;
+	--header-title-size: 24px;
+}
+
+.fix_area .page_deco{
+	pointer-events: none;
+	/* min-width:1484px; */
+	/* width:92.3%; */
+	width:1484px;
+	position: absolute;
+	top: -53px;
+	left: 50%;
+	transform: translateX(-50%);
+}
+
+.data .button.yellow{
+	bottom: 10.1%;
+}
+.data .button.green{
+	bottom: 8.3%;
+}
+.data .button.line{
+	bottom: 1%;
+}
+
+.player .button.yellow{
+	bottom: 12.2%;
+}
+.player .button.green{
+	bottom:9.9%;
+}
+.player .button.line{
+	bottom:0.7%;
+}
+
+.footer .button.yellow{
+	bottom:38%;
+}
+.footer .button.green{
+	bottom: 32.5%;
+}
+.footer .button.line{
+	bottom:9%;
+}
